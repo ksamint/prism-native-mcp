@@ -1,5 +1,8 @@
 # Prism Native MCP
 
+> **Fork addition** — [Rust MCP export tools for Prism 11.2.0 on macOS](export11/README.md) support saved graph export and verified Column template rendering. The original 11.1 server is documented below.
+
+
 **Connect an MCP client to native GraphPad Prism tables, statistics, graphs, and layouts.**
 
 Prism Native MCP is a local stdio server for GraphPad Prism on macOS. Supply
